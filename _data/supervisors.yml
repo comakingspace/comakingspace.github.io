@@ -8,11 +8,11 @@
     de: Masterstudent in Molekularbiologie mit Erfahrung in Elektronik, 3D-Druck und Embedded-Programmierung.
     en: Molecular biology student with experience in electronics, 3D printing and embedded software.
   image: Patrick.webp
-- name: Keno März
-  desc:
-    de: Medizininformatiker und DJ. Baut eine Jukebox. Interessiert an Holzarbeit, Entwicklung am Raspberry Pi und CNC-Techniken. Sprich mit mir über Projektideen, neue Musik, gutes Essen und wie man den Space verbessern kann.<br/><br/>Kümmert sich im Space um Förderanträge und Spendenkampagnen. Hilfe und Ideen sind immer Willkommen.
-    en: Medical computer scientist and DJ. Has an ongoing project of building a jukebox. Interested in woodworking, software development for the Raspberry Pi and CNC technologies. Talk to me about project ideas, new music, good food and how to improve the Space.<br/><br/>At the Comakingspace, Keno is taking care of grant applications and donation campaings. Help and ideas are always welcome!
-  image: Keno.webp
+- name: Martin Vogel
+  desc:  
+    de: Informatiker und Nerd mit einem Faible für das Handwerk. Privat arbeitet er vor allem gerne an Projekten rund um den Raspberry Pi und Heimautomatisierung.<br/><br/>Für den CoMakingSpace kümmert sich Martin vor allem um die IT Systeme.
+    en: Technology enthusiast and nerd with a soft spot for craftmanship. In his private life, he likes to work on projects around the Raspberry Pi and home automation.<br/><br/>At the CoMakingSpace, Martin is taking care of the IT systems.
+  image: Martin.webp
 - name: Kim Almasan
   desc:
     de: Informatiker, der sich in seiner Freizeit gerne mit Projekten rund um 3D-Druck und Elektronik beschäftigt. Seit einem Jahr beschäftigt er sich intensiv mit dem Thema Heimautomatisierung und kann euch hier bei Fragen weiterhelfen.<br/><br/>Im CoMakingSpace kümmert sich Kim um die 3D-Drucker und hilft Martin mit dem IT-Setup.

@@ -26,7 +26,7 @@
 *Vertreten durch:*
 {: .center}
 
-*Dr. Lukas Frese, Martin Vogel, Johannes Gruhler*
+*Dr. Lukas Frese, Johannes Gruhler, Keno März*
 {: .center}
 
 <br />
